@@ -1,0 +1,9 @@
+blobfile
+ipywidgets
+xatlas
+nvdiffrast
+rembg
+imageio-ffmpeg==0.4.7
+huggingface_hub==0.25.2
+diffusers==0.20.2
+xformers==0.0.22.post7    
