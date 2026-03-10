@@ -1,6 +1,6 @@
 # Stable Diffusion WebUI InstantMesh
 
-一个基于 [InstantMesh](https://github.com/Tencent/InstantMesh) 的自定义扩展，允许您从单一图像生成 3D 模型。
+一个基于 [InstantMesh](https://github.com/TencentARC/InstantMesh) 的自定义扩展，允许您从单一图像生成 3D 模型。
 
 ![InstantMesh 功能展示](doc/images/show.png)
 
